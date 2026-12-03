@@ -1,308 +1,120 @@
-.Hero{
-    height: calc(100vh - 100px);
- 
-    background: linear(180deg, #0c0c1d,#111132);
-
- overflow: hidden;
- position: relative;
-  
-
-}
-.wrapper {
-
-  max-width: 1366px;
-  height: 100%;
-
-z-index: -1;
-  .texthero{
-    width: 90%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 40px;
-z-index: -10;
-    margin-left:-140px;
-h2{
-    font-size: 70px;
-
-    font-weight: 700;
-   background:  radial-gradient(circle at 52.1% -29.6%, rgb(225, 25, 165) 40%, rgb(85, 13, 202) 100.2%);
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-letter-spacing: 10px;
-font-weight: 900;
+.Hero {
+  position: relative;
+  min-height: calc(100vh - 100px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
 }
 
-h1{
-  font-weight: 900;
-    font-size: 90px;
- color: #ffffff;
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-4);
+  padding-block: var(--space-4);
 }
 
+.texthero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
 
-  }
-  
-}
-
-
-
-img{
-  margin-top:100px;
-    width:50px;
-} 
-
-
-
-
-
-/* For very small screens */
-@media (max-width: 480px) {
-  .wrapper .texthero h2 {
-    font-size: 30px;
-    letter-spacing: 5px; /* Adjust letter-spacing for smaller screens */
-  }
-  .wrapper .texthero h1 {
-    font-size: 40px;
+  h2 {
+    font-size: clamp(1.75rem, 4.5vw, 4.25rem);
+    font-weight: 900;
+    letter-spacing: clamp(2px, 0.6vw, 8px);
+    line-height: 1.1;
   }
 
-  .contact-button{
-    z-index:-2;
+  h1 {
+    font-size: var(--fs-display);
+    font-weight: 900;
+    line-height: 1.05;
+    color: var(--text);
   }
 }
 
-.slidingtext {
-  
-    position: absolute;
-    font-size: 50vh;
-    bottom: 0px;
-    white-space:nowrap;
-    color: #0a0a0af8;
-    width: 50%;
-    font-weight: bold;
-    z-index: -40;
+.button-download {
+  display: inline-block;
+  margin-top: var(--space-2);
+  padding: 0.9rem 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--gradient);
+    border-color: transparent;
+    box-shadow: 0 0 24px rgba(225, 25, 165, 0.45);
+  }
 }
 
-.glow {
+.scroll-hint img {
+  width: 40px;
+  margin-top: var(--space-2);
+}
 
-  height: 50px;
-  
-  padding-right: 5px;
-  z-index: 10;
+/* Avatar with spinning glow ring behind it */
+.hero-avatar {
+  position: relative;
+  width: clamp(120px, 16vw, 220px);
+  aspect-ratio: 1;
+}
+
+.man {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 4px solid rebeccapurple;
+  background: url(../Assets/man-with-laptop_869640-496229.jpg) center / cover;
 }
 
 .spinner {
   position: absolute;
-  top: 16%;
-  left: 75%;
-  background-image: linear-gradient(rgb(186, 66, 255) 35%,rgb(0, 225, 255));
-  width: 200px;
-  height: 200px;
-  animation: spinning82341 1.7s linear infinite;
-  text-align: center;
-  border-radius: 100px;
+  inset: 0;
+  transform: translate(8%, 8%);
+  border-radius: 50%;
+  background-image: linear-gradient(rgb(186, 66, 255) 35%, var(--accent-cyan));
+  box-shadow: 0 -5px 20px rgb(186, 66, 255), 0 5px 20px var(--accent-cyan);
   filter: blur(1px);
-  box-shadow: 0px -5px 20px 0px rgb(186, 66, 255), 0px 5px 20px 0px rgb(0, 225, 255);
-  z-index: -1;
-}
-
-.spinner1 {
-  background-color: transparent;
-  
-   background-size: cover;
-  width: 200px;
-  height: 200px;
-  border-radius: 100px;
- 
+  animation: spinning82341 1.7s linear infinite;
 }
 
 @keyframes spinning82341 {
-  to {
-    transform: rotate(360deg);
-  }
+  from { transform: translate(8%, 8%) rotate(0deg); }
+  to { transform: translate(8%, 8%) rotate(360deg); }
 }
 
-.man{
-
-  background-image: url(../Assets//man-with-laptop_869640-496229.jpg);
-border: 4px solid rebeccapurple;
-
-float:right;
-margin-top: 96px;
-margin-right: 183px;
- width: 200px;
-  height: 200px;
-   border-radius: 100px;
-z-index: 10;
-background-size: cover;
-
-}
-
-
-
-.button-download{
-margin-top:250px;
- padding: 20px;
-  border: 1px solid white;
-  border-radius: 10px;
-  background-color: transparent;
-  color: rgb(177, 168, 151);
-  cursor: pointer;
-  margin-left: 120px;
-  font-weight: 600;
-  position: relative; 
-  z-index: -1; 
-  white-space:nowrap;
-}
-
-
-/* Responsive Design */
-
-
-
-
-
-/* Extra small screens (phones) */
-@media screen and (max-width: 500px) {
-  .texthero {
-      margin-left: -30px;
-      gap: 15px;
-  }
-  
-  .texthero h2 {
-      font-size: 30px;
-      letter-spacing: 3px;
-  }
-  
-  .texthero h1 {
-      font-size: 40px;
-  }
-  
-  .man {
-      width: 100px;
-      height: 100px;
-      margin-right: 60px;
-      margin-top: 129.5px;
-  }
-  
-  .spinner {
-      width: 100px;
-      height: 100px;
-      top: 22%;
-      left: 68%;
-  }
-  
-  .button-download {
-    margin-bottom:5px;
-      margin-left: 33px;
-      padding: 10px;
-      font-size: 14px;
-  }
-  
-  .slidingtext {
-      font-size: 20vh;
-  }
-  
-  .texthero img {
-      width: 30px;
-      margin-top: 50px;
-  }
-}
-
-/* Handle very small screens */
-@media screen and (max-width: 550px) {
-  .Hero{
-    height: calc(100vh - 100px);
- width:150%;
-    background: linear(180deg, #0c0c1d,#111132);
-
- overflow: hidden;
- position: relative;
-  
-
-}
-
-  .texthero {
-    margin-left: -30px;
-    gap: 15px;
-}
-
-.texthero h2 {
-    font-size: 30px;
-    letter-spacing: 3px;
-}
-
-.texthero h1 {
-    font-size: 40px;
-    white-space:nowrap;
-}
-
-.man {
-    width: 100px;
-    height: 100px;
-    margin-right: 38px;
-    margin-top: 144px;
-}
-
-.spinner {
-    width: 100px;
-    height: 100px;
-    top: 21.5%;
-    left: 74.5%;
-}
-
-.button-download {
-  margin-bottom:145px;
-    margin-left: 38px;
-    padding: 10px;
-    font-size: 14px;
-}
-
+/* Big faded word sliding behind the hero */
 .slidingtext {
-  
-    font-size: 20vh;
+  position: absolute;
+  bottom: -0.15em;
+  left: 0;
+  z-index: -1;
+  font-size: clamp(8rem, 40vh, 26rem);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  color: #0e0e10;
+  pointer-events: none;
 }
 
-.texthero img {
-    width: 30px;
-    margin-top: 50px;
-}
-.contact-button{
-  z-index:-2;
-}
-}
-
-
-@media screen and (max-width: 320px){
-
-  .Hero{
-    height: calc(100vh - 100px);
- width:161%;
-    background: linear(180deg, #0c0c1d,#111132);
-
- overflow: hidden;
- position: relative;
-
-}
- .man {
-  width: 100px;
-  height: 100px;
-  margin-right: 20%;
-  margin-top: 50px;
-}
-.spinner {
-  width: 100px;
-  height: 100px;
-  top: 12.5%;
-  left: 60.5%;
-}
-
-
-.button-download {
-  margin-bottom:90px;
-    margin-left: 29px;
-    padding: 10px;
-    font-size: 14px;
-}
+/* Tablets and phones: stack avatar above text */
+@media (max-width: 768px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+  .hero-avatar {
+    order: -1;
+  }
+  .slidingtext {
+    font-size: 30vh;
+  }
 }

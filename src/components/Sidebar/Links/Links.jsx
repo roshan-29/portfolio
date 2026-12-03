@@ -1,7 +1,8 @@
 import React from 'react'
 import './Links.scss'
 import {motion} from 'framer-motion'
-function Links() {
+import PropTypes from 'prop-types'
+function Links({ onNavigate }) {
   const variants={
     open:{
       transition: {
@@ -31,11 +32,13 @@ function Links() {
     <motion.div className="links"  variants={variants}>
    
     {items.map((item) => (
-<motion.a href ={`#${item}`} key ={item} variants={ invariants} whileHover={{scale:1.1}} whileTap={{scale:0.90}}> {item}</motion.a>
+<motion.a href ={`#${item}`} key ={item} variants={ invariants} whileHover={{scale:1.1}} whileTap={{scale:0.90}} onClick={onNavigate}> {item}</motion.a>
  
     ))}
     </motion.div>
   )
 }
+
+Links.propTypes = { onNavigate: PropTypes.func }
 
 export default Links

@@ -1,56 +1,40 @@
+.lamps {
+  position: relative;
+  overflow: hidden;
+}
 
-.cl{
-    margin-top:-30vh ;
-   z-index: -1;
+.cl {
+  margin-top: -30vh;
   letter-spacing: 0.9px;
-   
-
-    
 }
 
-.cl2{
-    margin-top:-97vh ;
-   z-index: -1;
-
-    
+.cl2 {
+  margin-top: -97vh;
+  pointer-events: none;
 }
-.text-2{
-  
+
+.text-2 {
   height: 4.8rem;
   display: flex;
-  fontWeight: 800;
-  justifyContent: center;
-
+  justify-content: center;
 }
 
-.text-3{
+.text-3 {
   height: 9rem;
   display: flex;
-  fontWeight: 800;
-  justifyContent: center;
-}
-@media screen and (max-width: 500px) {
-.lamps{
-  margin-top:150px;
-  width:150%;
-
-}
-  
-.text-2{
-  margin-top:-5px;
-    height: 1.97rem;
-    display: flex;
-    fontWeight: 600;
-    justifyContent: center;
-  margin-bottom:20px;
+  justify-content: center;
 }
 
-.text-3{
-  height: 13rem;
-  display: flex;
-  fontWeight: 800;
-  justifyContent: center;
-  margin-top:40px;
-}
-
+@media (max-width: 560px) {
+  .lamps {
+    margin-top: 4rem;
+  }
+  .text-2 {
+    height: 2rem;
+    margin-bottom: 1.25rem;
+  }
+  .text-3 {
+    height: 10rem;
+    margin-top: 2.5rem;
+  }
 }
