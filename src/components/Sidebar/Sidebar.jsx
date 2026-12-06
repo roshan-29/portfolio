@@ -29,9 +29,9 @@ const [open,setOpen]=useState(false);
   return (
     <motion.div className="sidebar" animate={open ? "open" : "closed"}>
     <motion.div className="bg" variants={variants} >
-<Links onNavigate={() => setOpen(false)}/>
+<Links/>
     </motion.div>
-   <ToggleButton open={open} setOpen={setOpen}/>
+   <ToggleButton setOpen={setOpen}/>
     </motion.div>
   )
 }

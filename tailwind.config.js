@@ -7,11 +7,7 @@ module.exports = {
   content: ["./src/**/*.{js,jsx}"],
   darkMode: "class",
   theme: {
-    extend: {
-      fontFamily: {
-        sans: ['"DM Sans"', ...defaultTheme.fontFamily.sans],
-      },
-    },
+    // rest of the code
   },
   plugins: [
     // rest of the code

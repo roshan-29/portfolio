@@ -1,9 +1,8 @@
 import {motion} from 'framer-motion'
 import './toggleButton.scss'
-import PropTypes from 'prop-types'
-const ToggleButton = ({open, setOpen}) => {
+const ToggleButton = ({setOpen}) => {
     return (
-        <button onClick={ ()=> setOpen(prev =>!prev)} className='button' aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>
+        <button onClick={ ()=> setOpen(prev =>!prev)} className='button'>
             <svg width="23" height="23" viewBox="0 0 23 23">
                  <motion.path strokeWidth="3" stroke="black" strokeLinecap="round" 
                     variants={{
@@ -31,7 +30,5 @@ const ToggleButton = ({open, setOpen}) => {
         </button>
     );
 }
-
-ToggleButton.propTypes = { open: PropTypes.bool, setOpen: PropTypes.func.isRequired };
 
 export default ToggleButton;
