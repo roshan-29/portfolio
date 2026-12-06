@@ -11,12 +11,10 @@ import { BrowserRouter } from 'react-router-dom';
 import GlobeDemo from './Globaldemo';
 import Contact from './components/Contact/Contact';
 import Cursor from './components/Cursor/Cursor';
-import { MotionConfig } from 'framer-motion';
 function App() {
   return (
      <BrowserRouter >
-    <MotionConfig reducedMotion="user">
-    <main>
+    <div>
     <Cursor />
       <section id="HOMEPAGE">
       
@@ -39,8 +37,7 @@ function App() {
 
       <section id="CONTACT" ><Contact/> </section>
     
-    </main>
-    </MotionConfig>
+    </div>
       </BrowserRouter>
     
   );

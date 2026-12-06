@@ -1,153 +1,287 @@
-.contact-container {
-  min-height: 100vh;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: center;
-  gap: var(--space-4);
-  padding-block: var(--space-5);
+.contactss{
+    margin-left:750px;
+    margin-top: -610px;
+   
 }
 
-.contact-main {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
-}
+.connect p{
+    margin-left: 90px;
+background:  radial-gradient(circle at 52.1% -29.6%, rgb(225, 25, 165) 40%, rgb(85, 13, 202) 100.2%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 
-.connect {
-  h2 {
-    font-size: clamp(3rem, 8vw, 5rem);
-    font-weight: 700;
-    line-height: 1;
-  }
-  p {
-    margin-top: var(--space-2);
-    font-size: var(--fs-h2);
-    font-weight: 900;
-    line-height: 1.2;
-    color: var(--text);
-  }
-}
-
-.contact-form {
-  width: 100%;
-  max-width: 520px;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-}
-
-/* Inputs with a floating label that moves up onto the border */
-.inputGroup {
-  position: relative;
-
-  input,
-  textarea {
-    width: 100%;
-    padding: 1rem;
-    font: inherit;
-    font-size: 1.05rem;
-    color: var(--text);
-    background-color: transparent;
-    border: 2px solid transparent;
-    border-image: var(--gradient) 1;
-    outline: none;
-    transition: box-shadow 0.3s ease;
-  }
-
-  textarea {
-    resize: vertical;
-    min-height: 120px;
-  }
-
-  input:hover,
-  input:focus,
-  textarea:hover,
-  textarea:focus {
-    box-shadow: 0 0 15px 3px rgba(225, 25, 165, 0.5), 0 0 15px 3px rgba(85, 13, 202, 0.5);
-  }
-
-  label {
-    position: absolute;
-    left: 0.75rem;
-    top: 1rem;
-    padding: 0 0.35rem;
+font-size: 79px;
+ font-family:Arial, Helvetica, sans-serif;
     font-weight: 600;
-    color: var(--text);
-    background: var(--bg);
-    pointer-events: none;
-    transform-origin: left center;
-    transition: transform 0.25s ease, top 0.25s ease, color 0.25s ease;
-  }
-
-  input:focus ~ label,
-  input:not(:placeholder-shown) ~ label,
-  textarea:focus ~ label,
-  textarea:not(:placeholder-shown) ~ label {
-    top: 0;
-    transform: translateY(-50%) scale(0.85);
-    color: var(--text-muted);
-  }
+}
+.connect h1{
+     margin-left: 100px;
+    font-size: 30px;
+    color: #ffffff;
+       font-weight: 900;
+         z-index: 500;
+         
+}
+.inputGroup {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 1em 0;
+  height: 90px;
+  width: 490px;
+  position: relative;
+  margin-left: 100px;
 }
 
+.inputGroup input,textarea {
+  font-size: 120%;
+  padding: 0.8em;
+  outline: none;
+  border: 2px solid transparent;
+  background-color: transparent;
+  width: 100%;
+  color: #ffffff; /* Text color when typing */
+  border-image: radial-gradient(circle at 52.1% -29.6%, rgb(225, 25, 165) 40%, rgb(85, 13, 202) 100.2%) 1;
+  border-image-slice: 1;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.inputGroup input:hover,
+.inputGroup input:focus,
+.inputGroup textarea:focus, 
+  .inputGroup textarea:hover{
+  box-shadow: 0 0 15px 3px rgba(225, 25, 165, 0.7), 0 0 15px 3px rgba(85, 13, 202, 0.7); /* Glow effect with gradient colors */
+  border-color: transparent; /* Keep border transparent while applying the box-shadow */
+}
+
+/* Label Styling */
+.inputGroup label {
+  font-size: 120%;
+  position: absolute;
+  left: 0;
+  padding: 0.8em;
+  margin-left: 0.5em;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  color: rgb(255, 255, 255);
+  font-weight:600;
+}
+
+.inputGroup :is(input:focus, input:valid)~label {
+  transform: translateY(0%) scale(.9);
+  margin-left:-85px;
+
+  padding: 0.4em;
+
+}
+
+.inputGroup :is(textarea:focus) ~label {
+  transform: translateY(0%) scale(.9);
+  margin-left:-95px;
+
+  padding: 0.4em;
+
+}   
 .contact-submit {
-  align-self: flex-start;
-  min-width: 140px;
+  margin-left: 265px;
+  margin-top: 20px;
   height: 50px;
-  padding: 0 1.5rem;
-  border-radius: 999px;
-  border: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: inherit;
+  width: 130px;
+  border-radius: 20px;
+  border: 2px solid rgb(0, 0, 0);
+  color: #ffffff;
+  box-shadow: 0px 0px 10px 3px rgb(136, 17, 240);
   font-weight: 900;
-  letter-spacing: 2px;
-  box-shadow: 0 0 10px 3px rgb(136, 17, 240);
-  cursor: pointer;
-  transition: background 0.3s, box-shadow 0.3s;
-
-  &:hover,
-  &:focus-visible {
-    background: var(--gradient);
-    box-shadow: 0 0 20px 4px rgba(225, 25, 165, 0.6);
-  }
-
-  &:disabled {
-    opacity: 0.6;
-    cursor: wait;
-  }
+  font-size: 120%;
+  letter-spacing: 3px;
 }
 
-.contactss {
-  min-width: 0;
-}
-
-/* Toast in the bottom-right corner */
+/* Styles for the pop-up overlay */
 .popup {
   position: fixed;
-  right: var(--gutter);
-  bottom: var(--space-4);
-  z-index: 1000;
+  top: -180px;
+  left:1050px;
+  width: 30%;
+  height: 70%;
+white-space:nowrap;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Ensures it's above other content */
+    font-size: 20px;
+    font-weight: 900;
+ 
 }
 
+/* Styles for the pop-up content */
 .popup-content {
-  padding: 0.9rem 1.25rem;
-  border-radius: var(--radius);
-  background: var(--gradient);
-  color: var(--text);
-  font-weight: 700;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+background:  radial-gradient(circle at 52.1% -29.6%, rgb(225, 25, 165) 40%, rgb(85, 13, 202) 100.2%);
+ color:black;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 195px;
+  
+  
+}
+.tick{
+
+  margin-top:6.5px;
+ 
 }
 
-.popup-error {
-  background: #b42318;
+@media only screen and  (max-width: 550px) {
+
+  /* Mobile styles */
+
+  .contactss{
+    margin-left:-105px;
+    margin-top: -400px;
+
+   
+   
+
 }
 
-@media (max-width: 900px) {
-  .contact-container {
-    grid-template-columns: 1fr;
-    padding-top: 100px; /* clear the fixed menu button */
-  }
-  .contactss {
-    margin-top: calc(var(--space-5) * -1);
-  }
+.connect p{
+    margin-left: 95px;
+background:  radial-gradient(circle at 52.1% -29.6%, rgb(225, 25, 165) 40%, rgb(85, 13, 202) 100.2%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+font-size: 70px;
+ font-family:Arial, Helvetica, sans-serif;
+    font-weight: 900;
+   
 }
+.connect h1{
+  margin-top:10px;
+ 
+     margin-left: 114px;
+    font-size: 25px;
+    color: #ffffff;
+       font-weight: 900;
+         z-index: 500;
+       
+         
+}
+.inputGroup {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 1em 0;
+  height: 70px;
+  width: 320px;
+  position: relative;
+  margin-left: 100px;
+  
+}
+
+.inputGroup input,textarea {
+  font-size: 120%;
+  padding: 0.8em;
+  outline: none;
+  border: 2px solid transparent;
+  background-color: transparent;
+  width: 100%;
+  color: #ffffff; /* Text color when typing */
+  border-image: radial-gradient(circle at 52.1% -29.6%, rgb(225, 25, 165) 40%, rgb(85, 13, 202) 100.2%) 1;
+  border-image-slice: 1;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.inputGroup input:hover,
+.inputGroup input:focus,
+.inputGroup textarea:focus, 
+  .inputGroup textarea:hover{
+  box-shadow: 0 0 15px 3px rgba(225, 25, 165, 0.7), 0 0 15px 3px rgba(85, 13, 202, 0.7); /* Glow effect with gradient colors */
+  border-color: transparent; /* Keep border transparent while applying the box-shadow */
+}
+
+/* Label Styling */
+.inputGroup label {
+  font-size: 100%;
+  position: absolute;
+  left: 0;
+  padding: 0.8em;
+  margin-left: 0.5em;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  color: rgb(255, 255, 255);
+  font-weight:800;
+  
+}
+
+.inputGroup :is(input:focus, input:valid)~label {
+  transform: translateY(0%) scale(.9);
+  margin-left:-85px;
+
+  padding: 0.4em;
+
+}
+
+.inputGroup :is(textarea:focus) ~label {
+  transform: translateY(0%) scale(.9);
+  margin-left:-95px;
+
+  padding: 0.4em;
+
+}   
+.contact-submit {
+  margin-left: 195px;
+  margin-top: 60px;
+  height: 50px;
+  width: 130px;
+  border-radius: 20px;
+  border: 2px solid rgb(0, 0, 0);
+  color: #ffffff;
+  box-shadow: 0px 0px 10px 3px rgb(136, 17, 240);
+  font-weight: 900;
+  font-size: 120%;
+  letter-spacing: 3px;
+ 
+}
+
+/* Styles for the pop-up overlay */
+.popup {
+  position: fixed;
+  top: -180px;
+  left:1050px;
+  width: 30%;
+  height: 80%;
+white-space:nowrap;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Ensures it's above other content */
+    font-size: 20px;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+}
+
+/* Styles for the pop-up content */
+.popup-content {
+background:  radial-gradient(circle at 52.1% -29.6%, rgb(225, 25, 165) 40%, rgb(85, 13, 202) 100.2%);
+
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 13px;
+  font-size: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 250px;
+  
+  
+}
+.tick{
+
+  margin-top:6.5px;
+ 
+}
+
+  }
