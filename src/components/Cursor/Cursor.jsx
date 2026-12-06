@@ -4,8 +4,8 @@ import './Cursor.scss';
 
 const Cursor = () => {
   // Initialize motion values for cursor position
-  const mouseX = useMotionValue(0);
-  const mouseY = useMotionValue(0);
+  const mouseX = useMotionValue(-100);
+  const mouseY = useMotionValue(-100);
 
   useEffect(() => {
     const handleMouseMove = (e) => {
