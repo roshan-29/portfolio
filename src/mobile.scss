@@ -1,0 +1,167 @@
+/*
+ * Phone-only fixes (screens up to 550px wide).
+ * Everything here sits inside one media query, so the desktop site is untouched.
+ * Colours, fonts and animations are not changed; this only fixes widths,
+ * positions and sizes so nothing is cut off or scrolls sideways on a phone.
+ * Delete this file and its import in App.jsx to undo all of it.
+ */
+@media only screen and (max-width: 550px) {
+  /* ---- Stop the page being wider than the phone ---- */
+  html,
+  body {
+    overflow-x: hidden;
+  }
+  .Hero,
+  .parallax,
+  .services,
+  .lamps,
+  .section-project,
+  #CONTACT {
+    width: 100% !important;
+    max-width: 100vw;
+  }
+
+  /* ---- Menu ---- */
+  .bg {
+    width: 100vw;
+  }
+
+  /* ---- Navbar: fit name + icons on one line ---- */
+  .navbar .wrapper {
+    padding: 0 8px 0 0;
+    gap: 6px;
+  }
+  .navbar .buttons {
+    margin-left: 92px;
+    --fs-size: 1em;
+    letter-spacing: 1px;
+  }
+  .navbar .card {
+    margin-left: 0;
+    gap: 0;
+  }
+  .navbar .socialContainer {
+    width: 30px;
+    height: 30px;
+  }
+
+  /* ---- Hero: text first, "Know More" under it, below the avatar ---- */
+  .Hero .wrapper {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+    padding: 150px 24px 0;
+  }
+  .Hero .wrapper .texthero {
+    margin-left: 0;
+    width: 100%;
+    height: auto;
+    gap: 20px;
+  }
+  .Hero .button-download {
+    margin: 0;
+  }
+  .Hero .texthero img {
+    margin-top: 10px;
+  }
+  .Hero .texthero h1 {
+    font-size: 36px;
+    white-space: normal;
+  }
+  .Hero .man {
+    margin-right: 30px;
+  }
+  .Hero .spinner {
+    left: auto;
+    right: 18px;
+    top: 160px;
+  }
+
+  /* ---- Parallax "scroll down!" ---- */
+  .parallax .textcontainer {
+    margin-left: 0;
+  }
+  .parallax .text-scroll {
+    margin-left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 56px;
+  }
+
+  /* ---- Skills ---- */
+  .skillss {
+    margin-top: -560px;
+    margin-left: 30px;
+    font-size: 64px;
+  }
+  .tools {
+    flex-wrap: wrap;
+    gap: 22px;
+    padding-right: 20px;
+  }
+
+  /* ---- "Code with Character" lamp + text ---- */
+  .lamps h1 {
+    font-size: 2rem;
+  }
+  .text-2 svg text {
+    font-size: 16px;
+  }
+
+  /* ---- Projects timeline ---- */
+  .section-project {
+    padding-left: 0;
+  }
+  .project-text {
+    margin-left: 0;
+    font-size: 56px;
+  }
+  .project-tagline {
+    margin-left: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+  }
+  .about-project {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .section-project .pl-20 {
+    padding-left: 3.5rem;
+  }
+  .section-project .w-\[20rem\] {
+    width: 15rem;
+  }
+
+  /* ---- Contact ---- */
+  #CONTACT {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 80px;
+  }
+  .connect p {
+    margin-left: 24px;
+    font-size: 60px;
+  }
+  .connect h1 {
+    margin-left: 24px;
+    margin-right: 24px;
+    font-size: 22px;
+  }
+  .inputGroup {
+    width: calc(100% - 124px);
+  }
+  .contact-submit {
+    margin-left: 100px;
+  }
+  .contactss {
+    margin-left: 0;
+    margin-top: 0;
+  }
+
+  /* "Message sent!" pop-up was placed off-screen on phones */
+  .popup {
+    left: 0;
+    width: 100%;
+  }
+}
