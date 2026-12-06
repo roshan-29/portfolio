@@ -11,6 +11,7 @@ import { BrowserRouter } from 'react-router-dom';
 import GlobeDemo from './Globaldemo';
 import Contact from './components/Contact/Contact';
 import Cursor from './components/Cursor/Cursor';
+import './mobile.scss';
 function App() {
   return (
      <BrowserRouter >
